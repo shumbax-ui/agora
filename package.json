@@ -1,0 +1,17 @@
+{
+  "name": "political-second-brain",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Al doilea creier politic pentru Romania: memorie, surse, rationament si verificare.",
+  "scripts": {
+    "dev": "node src/server.js",
+    "start": "node src/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.67.0"
+  }
+}

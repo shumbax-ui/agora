@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Agora - Al Doilea Creier Politic</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <aside class="panel">
+        <div>
+          <p class="eyebrow">Agora</p>
+          <h1>Al doilea creier politic</h1>
+          <p class="subtitle">Memorie, surse, rationament si verificare pentru Romania.</p>
+          <div class="status">
+            <span id="modelDot" class="dot"></span>
+            <span id="modelStatus">Verific modelul...</span>
+            <button id="refreshModel" class="ghost" type="button">Refresh</button>
+          </div>
+        </div>
+
+        <section>
+          <h2>Model AI</h2>
+          <select id="nvidiaModel"></select>
+          <p id="modelHint" class="small">Alege modelul pentru analiza principala.</p>
+          <button id="saveSettings" type="button">Salveaza modelul</button>
+        </section>
+
+        <label>
+          Mod de lucru
+          <select id="mode">
+            <option value="briefing">Briefing</option>
+            <option value="fact_check">Fact-check</option>
+            <option value="moral_compass">Moral Compass</option>
+            <option value="strategist">Strateg</option>
+            <option value="critic">Critic</option>
+            <option value="writer">Writer</option>
+            <option value="meeting_prep">Meeting Prep</option>
+            <option value="memory">Memory</option>
+          </select>
+        </label>
+
+        <section>
+          <h2>Memorie rapida</h2>
+          <textarea id="memoryNote" rows="4" placeholder="Tine minte ca..."></textarea>
+          <button id="saveMemory">Salveaza nota</button>
+        </section>
+
+        <section>
+          <h2>Profil</h2>
+          <p id="profileSummary" class="small">Se incarca...</p>
+          <textarea id="profileValues" rows="3" placeholder="Valori, separate prin virgula"></textarea>
+          <textarea id="profileInterests" rows="3" placeholder="Interese, separate prin virgula"></textarea>
+          <textarea id="profileActors" rows="3" placeholder="Oameni, partide, institutii urmarite"></textarea>
+          <button id="saveProfile">Actualizeaza profilul</button>
+        </section>
+
+        <section>
+          <h2>Surse locale</h2>
+          <input id="sourceFiles" type="file" accept=".txt,.md,text/plain,text/markdown" multiple />
+          <button id="importFiles" type="button">Importa fisiere</button>
+<h3>Import URL Knowledge</h3>
+<input
+  id="sourceUrlImport"
+  type="text"
+  placeholder="https://..."
+/>
+<button id="importUrlButton" type="button">
+  Importa URL
+</button>
+          <input id="sourceTitle" placeholder="Titlu sursa" />
+          <input id="sourceUrl" placeholder="URL optional" />
+          <select id="sourceType">
+            <option value="nota">Nota</option>
+            <option value="lege">Lege</option>
+            <option value="articol">Articol</option>
+            <option value="raport">Raport</option>
+            <option value="sedinta">Sedinta</option>
+            <option value="program">Program politic</option>
+          </select>
+          <textarea id="sourceContent" rows="5" placeholder="Lipeste textul, extrasul, concluziile sau documentul brut..."></textarea>
+          <button id="saveSource">Adauga sursa</button>
+          <p id="sourceSummary" class="small">Nu am incarcat inca lista.</p>
+        </section>
+      </aside>
+
+      <section class="workspace">
+        <div id="messages" class="messages"></div>
+        <form id="chatForm" class="composer">
+          <textarea
+            id="message"
+            rows="4"
+            placeholder="Scrie contextul: subiect, actori, ce vrei sa intelegi sau sa pregatesti..."
+          ></textarea>
+          <button type="submit">Trimite</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

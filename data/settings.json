@@ -1,0 +1,40 @@
+{
+  "defaultMode": "strategist",
+  "preferredProvider": "nvidia",
+  "nvidiaModel": "qwen/qwen3-next-80b-a3b-instruct",
+  "ollamaModel": "auto",
+  "availableProviders": [
+    "nvidia",
+    "ollama",
+    "local-fallback"
+  ],
+  "autoSaveMemory": true,
+  "responseStyle": "strategic",
+  "enableSourceSearch": true,
+  "providerOptions": [
+    {
+      "value": "nvidia",
+      "label": "NVIDIA API"
+    },
+    {
+      "value": "ollama",
+      "label": "Ollama Local"
+    },
+    {
+      "value": "local-fallback",
+      "label": "Local Fallback"
+    }
+  ],
+  "nvidiaModelOptions": [
+    "qwen/qwen3-next-80b-a3b-instruct",
+    "qwen/qwen3-235b-a22b"
+  ],
+  "ollamaModelOptions": [
+    "auto",
+    "qwen2.5:7b",
+    "llama3.1:8b",
+    "mistral:latest",
+    "phi3:latest",
+    "tinyllama:latest"
+  ]
+}
